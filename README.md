@@ -1,27 +1,32 @@
 # Hi, I'm mdhairya 👋
 
-I build practical machine-learning systems—from transformer implementations and LoRA fine-tuning to retrieval-augmented generation and on-device inference.
+**Building practical machine-learning systems, from first principles to efficient inference.**
 
-## What I work on
+I work on transformer implementations, LoRA fine-tuning, retrieval-augmented generation, and on-device ML.
 
-- **Deep learning:** PyTorch, TensorFlow, transformers, computer vision
-- **Efficient AI:** LoRA fine-tuning, quantization, TensorFlow Lite
+**Current focus:** Making ML projects easier to understand, reproduce, and run on modest hardware.
+
+## Areas of work
+
+- **Deep learning:** PyTorch, TensorFlow, transformers, and computer vision
+- **Efficient AI:** LoRA, quantization, and TensorFlow Lite
 - **Applied ML:** RAG systems, embeddings, FAISS, and local inference
 - **Foundations:** tokenizers and transformer architectures
 
-## Featured projects
+## Selected projects
 
-| Project | What it demonstrates |
+| Project | Focus |
 | --- | --- |
-| [Micro-LoRA-Tuner](https://github.com/mdhairya/Micro-LoRA-Tuner) | Parameter-efficient fine-tuning with LoRA |
 | [nano-transformer-ML](https://github.com/mdhairya/nano-transformer-ML) | A ground-up PyTorch Transformer implementation |
-| [Local-RAG-Pipline](https://github.com/mdhairya/Local-RAG-Pipline) | PDF question-answering with embeddings, FAISS, and LangChain |
+| [Micro-LoRA-Tuner](https://github.com/mdhairya/Micro-LoRA-Tuner) | Parameter-efficient fine-tuning with LoRA |
+| [Local-RAG-Pipeline](https://github.com/mdhairya/Local-RAG-Pipeline) | PDF question answering with embeddings, FAISS, and LangChain |
 | [Edge-LLM-TFLite](https://github.com/mdhairya/Edge-LLM-TFLite) | Converting and quantizing models for edge devices |
 | [TF-Text-Tokenizer-Suite](https://github.com/mdhairya/TF-Text-Tokenizer-Suite) | BPE and WordPiece tokenizers with TensorFlow Text |
 | [Multi-Modal-TF-Bot](https://github.com/mdhairya/Multi-Modal-TF-Bot) | Vision-language experimentation with TensorFlow |
 
-## Current focus
+## Recent explorations
 
-Making ML projects easier to understand, reproduce, and run on modest hardware.
+- [TensorForge](https://github.com/mdhairya/TensorForge) — scalar reverse-mode autodiff and a tiny neural network for learning backpropagation.
+- [ByteWeave](https://github.com/mdhairya/ByteWeave) — training and serialization of reversible byte-level BPE.
 
-Feel free to explore the repositories or open an issue if you want to discuss an idea.
+Explore the repositories below, or open an issue if you'd like to discuss an idea.
